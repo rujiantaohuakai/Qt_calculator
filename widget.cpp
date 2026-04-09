@@ -198,7 +198,7 @@ void Widget::bindButtons()
 
 void Widget::on_button_clicked()
 {
-    // sender()返回QObject *，通过qobject_cast转换为QPushButton *
+    // sender()返回QObject *，通过qobject_cast转换为QPushButton *，转换失败则返回Nullptr
     auto *button = qobject_cast<QPushButton *>(sender());
     if (button == nullptr) {
         return;
