@@ -1,0 +1,8 @@
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/QtCalculate.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/list_install_components.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/install.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/install/local.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/QtCalculate_autogen_timestamp_deps.dir
+D:/code/Qt/Learning/QtCalculate/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/QtCalculate_autogen.dir

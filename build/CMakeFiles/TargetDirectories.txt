@@ -1,0 +1,4 @@
+D:/code/Qt/Learning/QtCalculate/build/CMakeFiles/QtCalculate.dir
+D:/code/Qt/Learning/QtCalculate/build/CMakeFiles/INSTALL.dir
+D:/code/Qt/Learning/QtCalculate/build/CMakeFiles/ALL_BUILD.dir
+D:/code/Qt/Learning/QtCalculate/build/CMakeFiles/ZERO_CHECK.dir

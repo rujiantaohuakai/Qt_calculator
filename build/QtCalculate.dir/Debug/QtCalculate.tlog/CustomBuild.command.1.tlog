@@ -1,0 +1,22 @@
+^D:\CODE\QT\LEARNING\QTCALCULATE\BUILD\CMAKEFILES\84CA8C9F7420D48AD3FA322C7232E4BC\AUTOUIC_(CONFIG).STAMP.RULE
+setlocal
+cd D:\code\Qt\Learning\QtCalculate\build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\CODE\QT\LEARNING\QTCALCULATE\CMAKELISTS.TXT
+setlocal
+D:\Code_Software\Qt\Tools\CMake_64\bin\cmake.exe -SD:/code/Qt/Learning/QtCalculate -BD:/code/Qt/Learning/QtCalculate/build --check-stamp-file D:/code/Qt/Learning/QtCalculate/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
